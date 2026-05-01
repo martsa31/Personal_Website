@@ -1,11 +1,7 @@
-/* ============================================================
-   style.css — All visual styles for Sebastian's Personal Website
-   This file is linked from index.html via:
-   <link rel="stylesheet" href="style.css">
-   ============================================================ */
 
 
-/* ── GLOBAL RESET & BASE STYLES ───────────────────────────── */
+
+
 * {
   margin: 0;
   padding: 0;
@@ -20,7 +16,7 @@ body {
 }
 
 
-/* ── HEADER ───────────────────────────────────────────────── */
+
 header {
   background-color: #1a3a4a;
   color: #f5f0e8;
@@ -40,7 +36,7 @@ header p {
 }
 
 
-/* ── NAVIGATION BAR ───────────────────────────────────────── */
+
 nav {
   background-color: #2e6b80;
   padding: 12px 0;
@@ -57,13 +53,13 @@ nav a {
   transition: color 0.3s;
 }
 
-/* REQUIREMENT 3 — :hover pseudo-class on nav links */
+
 nav a:hover {
   color: #f0c060;
 }
 
 
-/* ── MAIN CONTENT AREA ────────────────────────────────────── */
+
 main {
   max-width: 960px;
   margin: 40px auto;
@@ -71,7 +67,7 @@ main {
 }
 
 
-/* ── SECTION CARDS ────────────────────────────────────────── */
+
 section {
   background-color: #ffffff;
   border-radius: 6px;
@@ -89,7 +85,7 @@ section h2 {
 }
 
 
-/* REQUIREMENT 2 — pseudo-element selector (::first-letter) */
+
 .intro-text::first-letter {
   font-size: 3.2rem;
   font-weight: bold;
@@ -101,7 +97,7 @@ section h2 {
 }
 
 
-/* REQUIREMENT 1 — float property to position image on the right */
+
 .profile-img {
   float: right;
   margin: 0 0 16px 24px;
@@ -118,14 +114,14 @@ section h2 {
 }
 
 
-/* ── PROJECTS SECTION ─────────────────────────────────────── */
+
 .project-title {
   color: #2e6b80;
   margin-bottom: 8px;
 }
 
 
-/* ── SKILLS TABLE ─────────────────────────────────────────── */
+
 table {
   width: 100%;
   border-collapse: collapse;
@@ -145,7 +141,7 @@ td {
   border-bottom: 1px solid #e0dbd0;
 }
 
-/* REQUIREMENT 4 — :nth-child(n) on table rows */
+
 table tr:nth-child(even) {
   background-color: #eaf2f5;
 }
@@ -159,7 +155,7 @@ table tr:hover {
 }
 
 
-/* ── CONTACT SECTION ──────────────────────────────────────── */
+
 .contact-intro {
   margin-bottom: 16px;
 }
@@ -181,14 +177,14 @@ table tr:hover {
   transition: color 0.3s, letter-spacing 0.3s;
 }
 
-/* REQUIREMENT 3 — :hover on contact links */
+
 .contact-links a:hover {
   color: #1a3a4a;
   letter-spacing: 1.5px;
 }
 
 
-/* ── FOOTER ───────────────────────────────────────────────── */
+
 footer {
   background-color: #1a3a4a;
   color: #a8c4d0;
